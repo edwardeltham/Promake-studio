@@ -22,7 +22,7 @@
   function inkOn(hex) { return lum(hex) > 0.35 ? '#0c0c0d' : '#f4f2ed'; }
 
   /* ---------- Render: home ---------- */
-  var FEATURED = ['humann', 'elan', 'vitomin', 'srikamatchi'];
+  var FEATURED = ['srikamatchi', 'elan', 'tngts', 'vanam'];
   function storyById(id) { for (var i = 0; i < STORIES.length; i++) if (STORIES[i].id === id) return STORIES[i]; return null; }
   function idx(s) { return STORIES.indexOf(s); }
 
@@ -167,7 +167,7 @@
       setupView();
     };
     if (first || reduce) { first = false; swap(); return; }
-    var w = $('#wipe'); $('#wipe-label').textContent = label;
+    var w = $('#wipe'); $('#wipe-label').textContent = view === 'home' ? '' : label; w.classList.toggle('is-home', view === 'home');
     w.classList.remove('out'); w.classList.add('in');
     setTimeout(function () { swap(); w.classList.remove('in'); w.classList.add('out'); }, 520);
   }

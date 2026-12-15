@@ -1,19 +1,5 @@
 /* Site content. Edit stories, clients and posts here. */
 var STORIES = [
-  { id: 'humann', name: 'Humann', sector: 'Mental health care', scope: 'Branding', q: 'Why do the last two letters hold hands?',
-    imgs: [['humann-hero.jpg', 'Humann brand photo with the tagline Mindful matches, holistic healing'], ['humann-card.jpg', 'Humann business card'], ['humann-palette.jpg', 'Humann colour palette: coral orange and melon orange']],
-    lead: 'Imagine a world where getting support for your mental health is effortless, stigma-free and made for you.',
-    story: 'Humann is an app that matches people with the right therapist in a few clicks. Its goal is to make caring for your mind feel as normal as caring for your body, and to bring that change to mental healthcare in India.',
-    logo: 'A typography-based logo. The final two letters, the “n” and “n”, become two people: a therapist and a patient, connected through Humann.',
-    parts: [['Two figures', 'The dots above the last two letters turn them into people standing side by side.'], ['The gradient', 'The letters start in deep orange, for a restless mind, and lighten in the final letter as the mind heals.'], ['The tagline', '“Mindful matches, holistic healing” sits on the same baseline, so the promise reads as part of the name.']],
-    colours: [['#EE6623', 'Coral orange', 'The chaotic mind. Warm and urgent, never cold or clinical.'], ['#F49148', 'Melon orange', 'The improved state. Lighter and calmer, used for the final letter.'], ['#FFFFFF', 'White', 'Space and quiet. The brand stays modern and minimal.']] },
-  { id: 'vitomin', name: 'Vitomin', sector: 'Health drink', scope: 'Packaging design', q: 'Why is the “o” a capsule?',
-    imgs: [['vitomin-hero.jpg', 'Vitomin logo over fresh oranges'], ['vitomin-bottle.jpg', 'Vitomin supplement bottle'], ['vitomin-pack.jpg', 'Vitomin vitamin C pack with orange slices']],
-    lead: 'A vitamin C drink that wanted to look as fresh as the fruit it comes from.',
-    story: 'Supplement shelves are full of clinical white boxes. Vitomin wanted to look natural, bright and full of energy, so the packaging leans into the orange itself: its colour, its slices and its round shape.',
-    logo: 'The “o” in the middle of the name is drawn as a capsule. One glance tells you this is a vitamin, and the rounded letters keep it friendly.',
-    parts: [['The capsule “o”', 'Turns the name into a picture of the product.'], ['Rounded letters', 'Soft and approachable. Health without the hospital feel.'], ['The capsule pattern', 'Repeated across the packs as a bold, geometric texture.']],
-    colours: [['#EC4F24', 'Peel', 'The deep orange of the skin. Used for the logo and key text.'], ['#F49E32', 'Pulp', 'Juicy and warm. Used in large blocks on the packs.'], ['#FAD8A0', 'Pith', 'The soft inside of the fruit. Gives the bold colours room.']] },
   { id: 'srikamatchi', name: 'Srikamatchi Medical Centre', sector: 'Health care', scope: 'Branding · Integrated marketing · Website maintenance', q: 'Why a cross made of pieces?',
     imgs: [['srikamatchi-planner.jpg', 'Srikamatchi Medical Centre 2026 yearly planner'], ['srikamatchi-posters.jpg', 'Srikamatchi social media posters'], ['srikamatchi-website.jpg', 'Srikamatchi Medical Centre website']],
     lead: 'A multi-speciality hospital in Thanjavur that wanted to feel modern, caring and close to its community.',
@@ -78,7 +64,7 @@ var POSTS = [
     b: 'A logo lives on billboards and on browser tabs, where it is 16 pixels wide. Thin lines disappear, small text turns to mush and gradients go muddy. That is why the strongest logos are simple shapes. Before we present a logo, we test it tiny, in one colour, and reversed out of black. If it fails any test, it is not finished.',
     r: 'If it does not work <span>small and in one colour</span>, it does not work.' },
   { t: 'Gestalt: your brain fills in the gaps', tag: 'Logos', art: 'gestalt',
-    b: 'Gestalt is a set of rules for how the brain groups what it sees. Closure means we complete broken shapes. Proximity means things that sit close together feel related. Designers use these to say two things at once: Humann’s last two letters read as two people, and Vitomin’s “o” reads as both a letter and a capsule.',
+    b: 'Gestalt is a set of rules for how the brain groups what it sees. Closure means we complete broken shapes. Proximity means things that sit close together feel related. Designers use these to say two things at once: Srikamatchi’s separate geometric pieces still read as one medical cross.',
     r: 'Let the viewer <span>finish the picture</span>. They will remember it.' },
   { t: 'Typeface personality', tag: 'Type', art: 'type',
     b: 'Every typeface has a voice before you read a single word. Serifs feel established and trustworthy. Geometric sans faces feel modern and precise. Condensed capitals feel urgent, like a headline. Rounded faces feel friendly. Picking a typeface is casting an actor: the words are the script, the font is how they are spoken.',
@@ -117,7 +103,7 @@ var STEPS = [
 
 var BELIEFS = [
   { h: 'Every shape earns its place', d: 'If we can\'t say out loud why a line, a curve or a colour is there, it goes. Simple marks last longer and work everywhere, from a 16-pixel icon to a 40-foot hoarding.' },
-  { h: 'Story before style', d: 'Trends fade. A brand built on something true about the business does not. Humann\'s two figures, Vitomin\'s capsule, Vanam\'s elephant: each one comes from the client\'s own world.' },
+  { h: 'Story before style', d: 'Trends fade. A brand built on something true about the business does not. Srikamatchi\'s cross of pieces, Vanam\'s elephant, the summit\'s temple tower: each one comes from the client\'s own world.' },
   { h: 'Looks good, works hard', d: 'Pretty is the minimum. A brand also has to communicate clearly, connect with people and convert. We design for the shelf, the feed and the sales sheet at the same time.' }
 ];
 
